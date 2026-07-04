@@ -1,0 +1,16 @@
+{
+    "required": true,
+    "package": "com.pfws.registrypurifier.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "mixins": [
+        "MixinRegistrySyncManager"
+    ],
+    "client": [
+        "MixinRegistryDataCollector",
+        "MixinHolderReference"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    },
+    "_comment": "无 refmap！避免 Mixin 使用 1.21.1 的 intermediary 名（class_8674/class_9173）查找 26.1 类。无 refmap 时 targets 字符串直接以 Mojang 名传递给运行时。"
+}

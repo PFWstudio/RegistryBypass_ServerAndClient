@@ -1,0 +1,37 @@
+{
+    "schemaVersion": 1,
+    "id": "pfws_purifier",
+    "version": "${version}",
+    "name": "RegistrySyncPurifier",
+    "description": "注册表同步净化器 — 服务端跳过注册表同步 + 客户端防止缺失条目断线。使模组客户端可正常进入精简服务端。由 PFWs 项目组开发。",
+    "authors": [
+        "PFWs项目组"
+    ],
+    "contact": {
+        "homepage": "https://github.com/PFWstudio/RegistrySyncPurifier",
+        "sources": "https://github.com/PFWstudio/RegistrySyncPurifier"
+    },
+    "license": "GPL-3.0",
+    "icon": "assets/pfws_purifier/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.pfws.registrypurifier.RegistryPurifierMod"
+        ]
+    },
+    "mixins": [
+        "pfws_purifier.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.16.0",
+        "minecraft": [">=1.21.1", "<=26.2"],
+        "java": ">=21",
+        "fabric-api": ">=0.102.0"
+    },
+    "suggests": {
+        "viaversion": ">=5.0.0"
+    },
+    "breaks": {
+        "viaversion": "<5.0.0"
+    }
+}
