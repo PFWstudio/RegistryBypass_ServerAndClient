@@ -8,8 +8,8 @@
         "PFWs项目组"
     ],
     "contact": {
-        "homepage": "https://github.com/PFWstudio/RegistrySyncPurifier",
-        "sources": "https://github.com/PFWstudio/RegistrySyncPurifier"
+        "homepage": "https://github.com/PFWstudio/RegistryBypass_ServerAndClient",
+        "sources": "https://github.com/PFWstudio/RegistryBypass_ServerAndClient"
     },
     "license": "GPL-3.0",
     "icon": "assets/pfws_purifier/icon.png",
